@@ -3,6 +3,7 @@
 robot/build
 robot/devel
 robot/src/uwb/scripts/test.py
+robot/src/rivlib
 report.log
 *.oct
 Thesis-*
